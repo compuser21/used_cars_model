@@ -226,14 +226,6 @@ Future Improvements
 
 ---
 
-## Author
-- Li Zhao (compuser21)
-- Aspiring Data Analyst / ML Engineer
-- Focus: Data Analysis, Machine Learning, and Real-world Data Projects
-- [GitHub: @compuser21](https://github.com/compuser21)
-
----
-
 ## Visualizations
 
 The following plots help evaluate the model's performance and understand
@@ -273,3 +265,11 @@ Top features:
 - `brand_KIA`
 
 ![Feature Importance](graphics/feature_importance.png)
+
+---
+
+## Author
+- Li Zhao (compuser21)
+- Aspiring Data Analyst / ML Engineer
+- Focus: Data Analysis, Machine Learning, and Real-world Data Projects
+- [GitHub: @compuser21](https://github.com/compuser21)
