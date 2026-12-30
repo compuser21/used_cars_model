@@ -1,4 +1,4 @@
-# Used Car Price Prediction 
+# Used Car Price Prediction Model
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit-learn%20Library-blue.svg)
