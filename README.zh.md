@@ -207,14 +207,6 @@ jupyter notebook notebooks/model.ipynb
 
 ---
 
-## 未来改进
-
-- 增加更多特征（燃料类型、保险、保养记录）。
-- 尝试 XGBoost / LightGBM 以获得更好的性能。
-- 对价格做对数变换，以处理偏态分布。
-- 使用 Flask 或 Streamlit 部署模型。
-
----
 
 ## 可视化结果
 
