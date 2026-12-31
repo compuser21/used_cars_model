@@ -1,5 +1,7 @@
 # Used Car Price Prediction Model
 
+**English** | [简体中文](README.zh.md)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit-learn%20Library-blue.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458.svg)
