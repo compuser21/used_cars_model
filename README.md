@@ -216,18 +216,6 @@ Key Learnings
 
 ---
 
-Future Improvements
-
-- Add more features (fuel type, insurance, service history).
-
-- Try XGBoost / LightGBM for better performance.
-
-- Use log-transformed price to handle skewness.
-
-- Deploy the model with Flask or Streamlit.
-
----
-
 ## Visualizations
 
 The following plots help evaluate the model's performance and understand
